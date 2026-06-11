@@ -90,6 +90,7 @@ h6,
     0% {
         transform: rotate(0deg);
     }
+
     100% {
         transform: rotate(360deg);
     }
@@ -393,7 +394,7 @@ a {
         max-width: 400px !important;
         vertical-align: middle !important;
         top: 100px;
-        left: 50px;
+        left: 4px;
     }
 
 }
@@ -449,18 +450,19 @@ a {
 
 /*** Header Carousal Animation ***/
 .scale-in {
-  animation: fadeInUp 1.8s ease-out forwards;
+    animation: fadeInUp 1.8s ease-out forwards;
 }
 
 @keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 
@@ -795,32 +797,36 @@ a {
 
 /*** Amenities ***/
 .portfolio-thumb {
-  position: relative;
-  overflow: hidden;
+    position: relative;
+    overflow: hidden;
 }
 
 .portfolio-info {
-  margin: 20px;
+    margin: 20px;
 }
+
 .portfolio-title {
     color: #fff;
 }
+
 .image-popup:hover .portfolio-image {
-  transform: scale(1.03);
+    transform: scale(1.03);
 }
+
 .portfolio-image {
-  display: block;
-  transition: transform 0.6s ease-out;
+    display: block;
+    transition: transform 0.6s ease-out;
 }
 
 /* Two Columns fit to screen in mobile view */
-.fit-to-mscreen{
+.fit-to-mscreen {
     flex-wrap: nowrap;
 }
+
 @media (max-width: 767px) {
     [class*="fit-to-mscreen"] {
         flex: 0 0 50%;
-        max-width: 50%;
+        max-width: 51%;
     }
 }
 
@@ -1443,13 +1449,24 @@ input[type="file"]::-webkit-file-selector-button:hover {
 @media (max-width: 767px) {
 
     .col-lg-6.col-12 {
-        /* width: 50%; */
         padding: 0 8px;
+        text-align: center;
+    }
+
+    .portfolio-thumb {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 
     .portfolio-image {
+        width: 100%;
+        max-width: 160px;
+        /* optional */
         height: 150px;
         object-fit: cover;
+        margin: 0 auto;
+        display: block;
     }
 
     .portfolio-info {
@@ -1457,5 +1474,14 @@ input[type="file"]::-webkit-file-selector-button:hover {
         display: flex;
         align-items: center;
         justify-content: center;
+        text-align: center;
+        width: 100%;
+        padding-top: 10px;
+    }
+
+    .portfolio-title {
+        margin: 0;
+        text-align: center;
+        line-height: 1.3;
     }
 }
